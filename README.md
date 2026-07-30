@@ -46,17 +46,20 @@ Production-inspired Infrastructure as Code project demonstrating modern Linux sy
 
 ---
 
-## ☁️ Terraform Proxmox Lab *(In Progress)*
+## ☁️ Terraform Proxmox Infrastructure as Code
 
-Infrastructure provisioning project focused on automating Ubuntu Server deployments on Proxmox VE using Terraform and Cloud-Init.
+Production-style Infrastructure as Code (IaC) project that automates the provisioning and configuration of Ubuntu virtual machines on Proxmox Virtual Environment using Terraform, Ansible, and GitHub Actions.
 
-**Focus**
+### Highlights
 
-- Proxmox API
-- Cloud-Init
-- Reusable Terraform modules
-- Infrastructure provisioning
-- Virtual machine lifecycle automation
+- Modular Terraform architecture
+- Multi-VM provisioning with `for_each`
+- Cloud-Init provisioning and SSH key injection
+- Dynamic IP discovery using the QEMU Guest Agent
+- Automatic Ansible inventory generation from Terraform outputs
+- End-to-end Terraform → Ansible deployment pipeline
+- GitHub Actions CI with Terraform, TFLint, Trivy, and ShellCheck
+- Semantic versioned releases through **v1.3.0**
 
 ➡️ https://github.com/edilbertorodriguez/terraform-proxmox-lab
 
