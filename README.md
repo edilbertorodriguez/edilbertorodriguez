@@ -1,106 +1,190 @@
 # Hi, I'm Edilberto Rodriguez 👋
 
-### Infrastructure Automation • Cybersecurity • Networking • Virtualization
+## Infrastructure Engineer • Linux Systems Administration • Infrastructure as Code • Cybersecurity
 
-I'm passionate about building practical infrastructure and cybersecurity labs that simulate real-world enterprise environments. My goal is to continuously develop hands-on experience in Infrastructure as Code (IaC), systems administration, networking, virtualization, and defensive cybersecurity.
+I'm a Computer Systems Engineering professor and Infrastructure Engineering enthusiast passionate about designing, automating, and securing production-inspired environments.
+
+Through my home lab, I build practical projects focused on Linux systems administration, Infrastructure as Code (IaC), networking, virtualization, and defensive cybersecurity. Every repository represents a real engineering project designed to simulate enterprise environments while continuously expanding my technical skills.
 
 ---
 
-## 🚀 Current Focus
+# 🚀 Current Focus
+
+I'm currently building an Infrastructure Engineering portfolio centered around:
 
 - Infrastructure as Code (Terraform)
 - Configuration Management (Ansible)
-- Proxmox VE Virtualization
-- Linux Administration
-- Network Engineering
+- Linux Systems Administration
+- Infrastructure Security Hardening
+- Proxmox Virtualization
+- Networking & VLAN Design
 - Blue Team Operations
-- Threat Detection & Monitoring
-- Home Lab Development
+- Home Lab Automation
+- GitHub Actions & CI/CD
 
 ---
 
-## 🛠️ Technologies & Platforms
+# ⭐ Featured Projects
 
-**Infrastructure**
-- Terraform
-- Proxmox VE
+## 🖥️ Ansible Homelab
+
+Production-inspired Infrastructure as Code project demonstrating modern Linux systems administration using Ansible.
+
+**Highlights**
+
+- Modular Ansible role architecture
+- Infrastructure security hardening
+- Idempotent automation
+- GitHub Actions CI
+- Architecture documentation
+- Production-quality linting and validation
+- Inventory-driven configuration management
+
+**Repository**
+
+➡️ https://github.com/edilbertorodriguez/ansible-homelab
+
+---
+
+## ☁️ Terraform Proxmox Lab *(In Progress)*
+
+Infrastructure provisioning project focused on automating Ubuntu Server deployments on Proxmox VE using Terraform and Cloud-Init.
+
+**Focus**
+
+- Proxmox API
 - Cloud-Init
-- Git & GitHub
-
-**Operating Systems**
-- Ubuntu Server
-- Debian
-- Windows Server
-- Raspberry Pi OS
-
-**Networking**
-- VLANs
-- TCP/IP
-- DNS
-- DHCP
-- VPNs
-- MikroTik
-- TP-Link Omada
-- UniFi
-
-**Cybersecurity**
-- Wazuh
-- Security Onion
-- Velociraptor (Learning)
-- MISP (Learning)
-
-**Hardware**
-- Raspberry Pi
-- Mini PCs
-- Home Lab Infrastructure
-
----
-
-## 📜 Certifications
-
-- ✅ Blue Team Level 1 (BTL1)
-
-### 📚 Currently Studying
-
-- CompTIA Security+
-
----
-
-## 📂 Featured Projects
-
-### 🚀 Terraform Proxmox Lab
-
-Infrastructure as Code project demonstrating automated Ubuntu Server deployments on Proxmox VE using reusable Terraform modules and Cloud-Init.
+- Reusable Terraform modules
+- Infrastructure provisioning
+- Virtual machine lifecycle automation
 
 ➡️ https://github.com/edilbertorodriguez/terraform-proxmox-lab
 
 ---
 
-## 🎯 Current Roadmap
+## 🔭 Upcoming Projects
 
-- ✅ Terraform + Proxmox
-- 🔄 Ansible Automation
-- ⏳ Wazuh Detection Lab
-- ⏳ Security Onion Monitoring Lab
-- ⏳ Velociraptor DFIR Lab
-- ⏳ MISP Threat Intelligence Lab
-- ⏳ CI/CD for Infrastructure
+- 📈 Monitoring Stack (Prometheus + Grafana)
+- 🛡️ Wazuh Detection Engineering Lab
+- 🔍 Security Onion Monitoring Lab
+- 🧪 Velociraptor DFIR Lab
+- 🐳 Docker Infrastructure Automation
+- ☸️ Kubernetes Homelab
+- 🎭 Puppet Configuration Management
 
 ---
 
-## 💼 Professional Interests
+# 🏠 Home Lab
+
+Current technologies deployed across my personal infrastructure:
+
+### Infrastructure
+
+- Proxmox VE
+- Ubuntu Server
+- Raspberry Pi
+- Mini PC Cluster
+- GitHub Actions
+- Cloud-Init
+
+### Infrastructure as Code
+
+- Ansible
+- Terraform
+- Git
+- GitHub
+
+### Networking
+
+- VLAN Segmentation
+- DNS
+- DHCP
+- VPN
+- MikroTik
+- TP-Link Omada
+- UniFi
+
+### Security
+
+- Wazuh
+- Security Onion
+- Fail2ban
+- UFW
+- Linux Audit Framework (auditd)
+- Velociraptor *(Learning)*
+- MISP *(Learning)*
+
+---
+
+# 📜 Certifications
+
+- ✅ Blue Team Level 1 (BTL1)
+
+### Currently Studying
+
+- CompTIA Security+
+- CompTIA CySA+ *(Planned)*
+
+---
+
+# 👨‍🏫 Teaching & Technical Leadership
+
+Alongside my engineering projects, I've spent more than a decade teaching Computer Systems Engineering at the university level.
+
+Areas I've taught include:
+
+- Computer Networks
+- Linux Administration
+- Cybersecurity
+- Cloud Connectivity
+- Systems Administration
+- Programming
+
+I've also designed cybersecurity workshops and practical laboratory environments that emphasize hands-on learning and real-world problem solving.
+
+---
+
+# 🎯 2026 Roadmap
+
+✅ Production-quality Ansible repository
+
+✅ Infrastructure documentation
+
+🔄 Terraform + Proxmox automation
+
+⏳ Monitoring Stack
+
+⏳ Wazuh Detection Engineering
+
+⏳ Kubernetes Homelab
+
+⏳ Puppet Configuration Management
+
+⏳ Infrastructure CI/CD expansion
+
+---
+
+# 💼 Professional Interests
 
 I'm interested in opportunities involving:
 
-- Cybersecurity
-- Cloud Infrastructure
+- Infrastructure Engineering
+- Linux Systems Administration
 - Infrastructure Automation
+- DevOps
+- Cybersecurity
+- Network Engineering
 - Satellite Communications
-- Network Security
-- Virtualization
 - Systems Engineering
-
 
 ---
 
-> *Always learning. Always building.*
+# 💡 Engineering Philosophy
+
+I believe the best way to learn infrastructure engineering is by designing, documenting, automating, and validating production-inspired environments.
+
+Every repository in this profile represents an incremental step toward mastering enterprise infrastructure, automation, and cybersecurity.
+
+---
+
+> **Always learning. Always building.**
